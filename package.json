@@ -40,7 +40,7 @@
     "clsx": "^2.1.1",
     "csp-header": "^6.4.0",
     "html-react-parser": "^6.1.8",
-    "isbot": "^5.2.2",
+    "isbot": "^5.2.5",
     "lucide-react": "^1.77.0",
     "pino": "^10.4.0",
     "react": "19.3.1",
