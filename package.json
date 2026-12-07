@@ -29,7 +29,7 @@
     "@navikt/nav-dekoratoren-moduler": "^4.5.0",
     "@navikt/oasis": "^4.2.2",
     "@navikt/pino-logger": "^5.0.1",
-    "@radix-ui/react-slider": "^1.4.7",
+    "@radix-ui/react-slider": "^1.6.1",
     "@react-router/node": "8.5.3",
     "@react-router/serve": "8.5.3",
     "@rvf/react": "^8.1.3",
